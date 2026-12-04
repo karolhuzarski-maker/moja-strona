@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Trauma Workshop | H-CORE edu</title>
-  <meta name="description" content="Trauma Workshop H-CORE edu — praktyczne szkolenie urazowe dla ratowników medycznych: Stress Lab, Hot/Warm/Cold, STOP THE BLEED® i scenariusze ZRM." />
+  <meta name="description" content="Trauma Workshop H-CORE edu — praktyczne szkolenie urazowe dla ratowników medycznych: Stress Lab, Hot/Warm/Cold, STOP KRWOTOKOM SYSTEM i scenariusze ZRM." />
   <link rel="preload" as="image" href="assets/trauma-workshop/stress-lab-poster.webp" fetchpriority="high" />
   <style>
     :root {
@@ -37,7 +37,7 @@
       margin: 0;
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       background:
-        linear-gradient(rgba(11, 12, 15, .72), rgba(11, 12, 15, .72)),
+        linear-gradient(rgba(11, 12, 15, var(--medic-overlay, .72)), rgba(11, 12, 15, var(--medic-overlay, .72))),
         url("/medic cbs.png?v=20261204-medic") center/cover no-repeat fixed,
         radial-gradient(1200px 700px at 70% -10%, rgba(209, 11, 11, .25), transparent 60%),
         radial-gradient(900px 600px at 20% 0%, rgba(255, 255, 255, .06), transparent 55%),
@@ -206,7 +206,7 @@
       text-transform: uppercase;
     }
 
-    .stb-included {
+    .sks-included {
       display: flex;
       align-items: center;
       gap: 10px;
@@ -219,7 +219,7 @@
       box-shadow: 0 10px 28px rgba(0, 0, 0, .32);
     }
 
-    .stb-included img {
+    .sks-included img {
       display: block;
       width: 126px;
       height: auto;
@@ -227,7 +227,7 @@
       background: #fff;
     }
 
-    .stb-included strong {
+    .sks-included strong {
       max-width: 6.5ch;
       color: #fff;
       font-size: 12px;
@@ -381,7 +381,7 @@
     @media (min-width: 861px) {
       body {
         background:
-          linear-gradient(rgba(11, 12, 15, .72), rgba(11, 12, 15, .72)),
+          linear-gradient(rgba(11, 12, 15, var(--medic-overlay, .72)), rgba(11, 12, 15, var(--medic-overlay, .72))),
           url("/medic cbs.png?v=20261204-medic") center/contain no-repeat fixed,
           radial-gradient(1200px 700px at 70% -10%, rgba(209, 11, 11, .25), transparent 60%),
           radial-gradient(900px 600px at 20% 0%, rgba(255, 255, 255, .06), transparent 55%),
@@ -485,6 +485,7 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="/assets/css/medic-mobile.css?v=20261204-shade" />
 </head>
 <body>
   <div class="wrap">
@@ -515,13 +516,13 @@
         <div class="hero-copy">
           <div class="hero-topline">
             <p class="eyebrow">Warsztat dla ratowników medycznych</p>
-            <div class="stb-included" aria-label="Kurs STOP THE BLEED w cenie szkolenia">
-              <img src="assets/trauma-workshop/stop-the-bleed-logo.png" width="232" height="74" alt="STOP THE BLEED®" />
+            <div class="sks-included" aria-label="Kurs STOP KRWOTOKOM SYSTEM w cenie szkolenia">
+              <img src="https://stopkrwotokom-system.pl/assets/images/logo-stop-krwotokom-system-20261130.webp" width="1200" height="600" alt="STOP KRWOTOKOM SYSTEM" />
               <strong>Kurs w cenie</strong>
             </div>
           </div>
           <h1 id="trauma-workshop-title">Trauma <span>Workshop</span></h1>
-          <p class="lead">Interwencje urazowe w strefach Hot / Warm / Cold dla ZRM. Seminarium praktyczne oparte na założeniach TECC, STOP THE BLEED® oraz logice MARCH / PAWS.</p>
+          <p class="lead">Interwencje urazowe w strefach Hot / Warm / Cold dla ZRM. Seminarium praktyczne oparte na założeniach TECC, programie STOP KRWOTOKOM SYSTEM oraz logice MARCH / PAWS.</p>
           <p class="stress-copy"><strong>Stress Lab</strong> przenosi kluczowe działania do warunków presji, hałasu i ograniczonego światła. To praktyka decyzji i procedur wtedy, gdy samo odtworzenie schematu nie wystarcza.</p>
 
           <ul class="meta" aria-label="Najważniejsze informacje">
@@ -545,17 +546,15 @@
         </div>
 
         <div class="program-pages">
-          <img class="program-page" src="assets/trauma-workshop/program-1.webp" width="1241" height="1754" loading="lazy" decoding="async" alt="Trauma Workshop — informacje podstawowe, strona 1 z 6" />
-          <img class="program-page" src="assets/trauma-workshop/program-2.webp" width="1241" height="1754" loading="lazy" decoding="async" alt="Dlaczego ten warsztat, dla kogo i najważniejsze efekty szkolenia, strona 2 z 6" />
-          <img class="program-page" src="assets/trauma-workshop/program-3.webp" width="1241" height="1754" loading="lazy" decoding="async" alt="Program szkolenia — moduły A i B, strona 3 z 6" />
-          <img class="program-page" src="assets/trauma-workshop/program-4.webp" width="1241" height="1754" loading="lazy" decoding="async" alt="Program szkolenia — moduły C, D i E, strona 4 z 6" />
-          <img class="program-page" src="assets/trauma-workshop/program-5.webp" width="1241" height="1754" loading="lazy" decoding="async" alt="Harmonogram Trauma Workshop, strona 5 z 6" />
-          <img class="program-page" src="assets/trauma-workshop/program-6.webp" width="1241" height="1754" loading="lazy" decoding="async" alt="Certyfikaty, prowadzący i formalności, strona 6 z 6" />
+          <img class="program-page" src="assets/trauma-workshop/program-sks-1.webp" width="1239" height="1752" loading="lazy" decoding="async" alt="Trauma Workshop — opis i efekty szkolenia, strona 1 z 4" />
+          <img class="program-page" src="assets/trauma-workshop/program-sks-2.webp" width="1239" height="1752" loading="lazy" decoding="async" alt="Trauma Workshop — model TECC i moduł STOP KRWOTOKOM SYSTEM, strona 2 z 4" />
+          <img class="program-page" src="assets/trauma-workshop/program-sks-3.webp" width="1239" height="1752" loading="lazy" decoding="async" alt="Trauma Workshop — drogi oddechowe, ewakuacja i symulacje, strona 3 z 4" />
+          <img class="program-page" src="assets/trauma-workshop/program-sks-4.webp" width="1239" height="1752" loading="lazy" decoding="async" alt="Trauma Workshop — harmonogram, certyfikaty i organizator, strona 4 z 4" />
         </div>
 
         <div class="program-footer">
           <p>Wolisz zachować program na później?</p>
-          <a class="button" href="Trauma_Workshop_H_CORE_tactical_FINAL_poprawiony.pdf" download>Pobierz program PDF</a>
+          <a class="button" href="Trauma_Workshop_H_CORE_tactical_FINAL_poprawiony.pdf?v=20261204-sks" download>Pobierz program PDF</a>
         </div>
       </section>
     </main>

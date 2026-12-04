@@ -8,14 +8,14 @@
     @import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Rajdhani:wght@600;700&display=swap");
     :root { --bg:#0b0c0f; --muted:#a9b0c0; --text:#f3f5ff; --line:rgba(255,255,255,.10); --shadow:0 18px 60px rgba(0,0,0,.55); --radius:16px; }
     * { box-sizing: border-box; }
-    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,Helvetica,sans-serif; background:linear-gradient(rgba(11,12,15,.72),rgba(11,12,15,.72)),url("medic cbs.png?v=20261204-medic") center/cover no-repeat fixed,radial-gradient(1200px 700px at 70% -10%, rgba(209,11,11,.25), transparent 60%),radial-gradient(900px 600px at 20% 0%, rgba(255,255,255,.06), transparent 55%),var(--bg); color:var(--text); line-height:1.5; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,Helvetica,sans-serif; background:linear-gradient(rgba(11, 12, 15, var(--medic-overlay, .72)),rgba(11, 12, 15, var(--medic-overlay, .72))),url("medic cbs.png?v=20261204-medic") center/cover no-repeat fixed,radial-gradient(1200px 700px at 70% -10%, rgba(209,11,11,.25), transparent 60%),radial-gradient(900px 600px at 20% 0%, rgba(255,255,255,.06), transparent 55%),var(--bg); color:var(--text); line-height:1.5; }
 
 
     /* Desktop: pokazuj całe zdjęcie tła (bez nadmiernego zoomu) */
     @media (min-width:861px) {
       body {
         background:
-          linear-gradient(rgba(11, 12, 15, .72), rgba(11, 12, 15, .72)),
+          linear-gradient(rgba(11, 12, 15, var(--medic-overlay, .72)), rgba(11, 12, 15, var(--medic-overlay, .72))),
           url("medic cbs.png?v=20261204-medic") center/contain no-repeat fixed,
           radial-gradient(1200px 700px at 70% -10%, rgba(209, 11, 11, .25), transparent 60%),
           radial-gradient(900px 600px at 20% 0%, rgba(255, 255, 255, .06), transparent 55%),
@@ -49,6 +49,7 @@
     @media (max-width:860px) { header { flex-direction:column; align-items:stretch; } .brand { justify-content:center; } nav { justify-content:center; } .grid { grid-template-columns:1fr; } }
     @media (max-width:520px) { .wrap { padding:12px; } .tab-btn { width:100%; text-align:center; } nav { width:100%; } .hero h2 { white-space:normal; } }
 </style>
+  <link rel="stylesheet" href="/assets/css/medic-mobile.css?v=20261204-shade" />
 </head>
 <body>
   <div class="wrap">
@@ -73,7 +74,7 @@
     <main class="grid">
       <section class="card about-card" role="button" tabindex="0" aria-label="Pokaż zdjęcie w pełnym rozmiarze">
         <h2>O H-CORE Edu</h2>
-        <p>Autorski projekt szkoleniowy Karola Huzarskiego — ratownika medycznego, instruktora STOP THE BLEED® oraz Combat Lifesaver.</p>
+        <p>Autorski projekt szkoleniowy Karola Huzarskiego — ratownika medycznego, instruktora STOP KRWOTOKOM SYSTEM oraz Combat Lifesaver.</p>
         <p>H-CORE Edu powstało z praktyki ratownictwa, doświadczenia operacyjnego i pracy w środowisku międzynarodowym: Afganistan / NATO Resolute Support oraz Ukraina / OSCE SMM.</p>
         <p>Projekt koncentruje się na przygotowaniu do działania w pierwszych minutach zdarzenia oraz w sytuacjach, w których system pomocy może być opóźniony, przeciążony albo niedostępny.</p>
         <p>Obszary działania H-CORE Edu to kontrola masywnych krwotoków, pierwsza pomoc taktyczna, reagowanie na zdarzenia masowe, komunikacja awaryjna, blackout oraz podstawowa gotowość na pierwsze 24 h kryzysu.</p>
@@ -84,7 +85,7 @@
         <ul>
           <li>programy szkoleniowe oparte na aktualnych wytycznych TCCC / TECC oraz logice MARCH-PAWS</li>
           <li>szkolenia TOTC™ i TMTC™ prowadzi instruktor CLS ZPWIR</li>
-          <li>moduły STOP THE BLEED® realizowane we współpracy z akredytowanym ośrodkiem Stop the Bleed Coalition — Stop Krwotokom</li>
+          <li>szkolenia z kontroli masywnych krwotoków w ramach programu STOP KRWOTOKOM SYSTEM</li>
           <li>szkolenia obejmują również elementy łączności kryzysowej i gotowości 24 h, z użyciem radiokomunikacji krótkofalowej, przenośnych akumulatorów, ładowarek solarnych oraz źródeł zasilania stacjonarnego</li>
         </ul>
       </section>
@@ -98,7 +99,7 @@
           <li>wysoki standard szkolenia oparty na aktualnych wytycznych TCCC / TECC oraz logice MARCH-PAWS</li>
           <li>szkolenie prowadzone przez instruktorów z odpowiednimi uprawnieniami i doświadczeniem</li>
           <li>przemyślany program nastawiony na praktykę i realne działanie</li>
-          <li>certyfikat STOP THE BLEED® po ukończeniu modułu</li>
+          <li>certyfikat STOP KRWOTOKOM SYSTEM po ukończeniu modułu</li>
         </ul>
       </section>
       
