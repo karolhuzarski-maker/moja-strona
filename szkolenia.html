@@ -65,10 +65,25 @@
     .training-card__content > p:last-of-type {margin-bottom:14px;}
     .training-card .training-cta {display:inline-flex;align-items:center;align-self:flex-start;margin-top:auto;padding:9px 13px;border:1px solid rgba(209,11,11,.65);border-radius:8px;background:linear-gradient(180deg,#d10b0b,#8f0505);font-size:.85rem;font-weight:800;letter-spacing:.04em;color:#fff}
     #hcore-k9-card .training-card__media img {object-position:50% 24%;filter:contrast(1.04) saturate(.93);background:#090d13}
-    a.card.sks-system-card {grid-column:1 / -1;display:flex;min-height:0;padding:22px 24px;border-color:rgba(209,11,11,.45);background:linear-gradient(110deg,rgba(209,11,11,.14),rgba(255,255,255,.03) 55%),linear-gradient(180deg,#15171d,#101116)}
-    a.card.sks-system-card:hover, a.card.sks-system-card:focus-visible {border-color:rgba(209,11,11,.85);background:linear-gradient(110deg,rgba(209,11,11,.2),rgba(255,255,255,.06) 55%),linear-gradient(180deg,#15171d,#101116)}
-    a.card.sks-system-card:focus-visible {outline:2px solid #f3f5ff;outline-offset:2px}
-    .sks-system-card .training-card__content > p:last-of-type {max-width:85ch}
+    button.card.sks-system-card {grid-column:1 / -1;display:grid;grid-template-columns:minmax(180px,270px) 1fr;align-items:center;gap:26px;width:100%;min-height:0;padding:24px;border-color:rgba(209,11,11,.65);border-left:6px solid #d10b0b;background:linear-gradient(110deg,rgba(209,11,11,.2),rgba(255,255,255,.04) 60%),#121419;color:inherit;font:inherit;text-align:left;box-shadow:0 20px 50px rgba(0,0,0,.32)}
+    button.card.sks-system-card:hover, button.card.sks-system-card:focus-visible {border-color:#e52b2b;background:linear-gradient(110deg,rgba(209,11,11,.27),rgba(255,255,255,.07) 60%),#121419}
+    button.card.sks-system-card:focus-visible {outline:2px solid #f3f5ff;outline-offset:3px}
+    .sks-system-card__logo {display:block;width:100%;padding:10px;border-radius:12px;background:#fff;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+    .sks-system-card__logo img {display:block;width:100%;height:auto;margin:0;border-radius:0}
+    .sks-system-card__eyebrow {color:#ff8585;font-size:.78rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+    .sks-system-card .training-card__content {align-items:flex-start}
+    .sks-system-card .training-card__content h2 {margin:3px 0 7px;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.1}
+    .sks-system-card .training-card__content > p:last-of-type {max-width:65ch}
+    .sks-system-card .training-cta {display:inline-flex;align-items:center;margin-top:0;padding:9px 13px;border:1px solid rgba(209,11,11,.65);border-radius:8px;background:linear-gradient(180deg,#d10b0b,#8f0505);font-size:.85rem;font-weight:800;letter-spacing:.04em;color:#fff}
+    .sks-dialog {width:min(540px,calc(100% - 28px));max-height:calc(100dvh - 28px);padding:26px;border:1px solid rgba(209,11,11,.65);border-radius:16px;background:#14161b;color:var(--text);box-shadow:0 25px 90px rgba(0,0,0,.7)}
+    .sks-dialog::backdrop {background:rgba(3,5,8,.82)}
+    .sks-dialog h2 {margin:12px 0 9px;font-family:"Rajdhani","Segoe UI",sans-serif;font-size:1.8rem;line-height:1.1}
+    .sks-dialog p {margin:0 0 18px;color:#c8d0e2}
+    .sks-dialog__logo {display:block;width:min(240px,75%);height:auto;padding:7px;border-radius:8px;background:#fff}
+    .sks-dialog__close {position:absolute;top:10px;right:10px;width:40px;height:40px;border:1px solid rgba(255,255,255,.25);border-radius:8px;background:#20232b;color:#fff;font-size:24px;cursor:pointer}
+    .sks-dialog__link {display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border-radius:8px;background:#bd0b0b;color:#fff;font-weight:800;text-decoration:none}
+    .sks-dialog__link:hover,.sks-dialog__link:focus-visible {background:#e01a1a}
+    @media (max-width:700px) {button.card.sks-system-card {grid-template-columns:1fr;gap:16px;padding:18px}.sks-system-card__logo {max-width:250px}}
   </style>
   <link rel="stylesheet" href="/assets/css/medic-mobile.css?v=20261205-header" />
 </head>
@@ -91,14 +106,16 @@
     </section>
 
     <main class="grid">
-      <a class="card clickable training-card sks-system-card" id="sks-system-card" href="https://stopkrwotokom-system.pl/" target="_blank" rel="noopener noreferrer" aria-label="Poznaj STOP KRWOTOKOM SYSTEM (otwiera się w nowej karcie)">
+      <button class="card clickable sks-system-card" id="sks-system-card" type="button" aria-haspopup="dialog" aria-controls="sks-dialog">
+        <span class="sks-system-card__logo"><img src="https://stopkrwotokom-system.pl/assets/images/logo-stop-krwotokom-system-20261130.webp" alt="Logo STOP KRWOTOKOM SYSTEM" width="1200" height="600" /></span>
         <div class="training-card__content">
+          <span class="sks-system-card__eyebrow">Program H-CORE EDU</span>
           <h2>STOP KRWOTOKOM SYSTEM</h2>
           <p><strong>Polski system kontroli krwotoków</strong></p>
-          <p>Autorski system edukacyjny H-CORE EDU obejmujący szkolenia podstawowe i instruktorskie, jednolity standard szkoleniowy, dedykowany portal instruktorski oraz własny system certyfikacji.</p>
-          <span class="training-cta">POZNAJ SYSTEM</span>
+          <p>Szkolenia podstawowe i instruktorskie, standard szkoleniowy, portal instruktora i certyfikacja.</p>
+          <span class="training-cta">POZNAJ PROGRAM</span>
         </div>
-      </a>
+      </button>
 
       <a class="card clickable training-card" id="hcore-k9-card" href="h-core-k9.html" aria-label="Zobacz program kursu H-CORE K9 Pierwsza pomoc dla psów">
         <div class="training-card__content">
@@ -167,6 +184,14 @@
     </main>
   </div>
 
+  <dialog class="sks-dialog" id="sks-dialog" aria-labelledby="sks-dialog-title">
+    <form method="dialog"><button class="sks-dialog__close" type="submit" aria-label="Zamknij okno">×</button></form>
+    <img class="sks-dialog__logo" src="https://stopkrwotokom-system.pl/assets/images/logo-stop-krwotokom-system-20261130.webp" alt="" width="1200" height="600" />
+    <h2 id="sks-dialog-title">STOP KRWOTOKOM SYSTEM</h2>
+    <p>Polski system kontroli krwotoków H-CORE EDU. Poznaj program, szkolenia i ścieżkę instruktorską na osobnej stronie.</p>
+    <a class="sks-dialog__link" href="https://stopkrwotokom-system.pl/" target="_blank" rel="noopener noreferrer">Przejdź do strony SKS ↗</a>
+  </dialog>
+
   <div class="image-modal" id="pdf-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Oferta szkolenia">
     <button class="image-modal-close" id="pdf-modal-close" type="button" aria-label="Zamknij">×</button>
     <iframe class="pdf-modal-content" id="pdf-modal-frame" title="Oferta szkolenia PDF"></iframe>
@@ -176,6 +201,9 @@
   
 
 <script>
+    document.getElementById("sks-system-card").addEventListener("click", () => {
+      document.getElementById("sks-dialog").showModal();
+    });
     const pdfModal = document.getElementById("pdf-modal");
     const pdfModalCloseBtn = document.getElementById("pdf-modal-close");
     const pdfModalFrame = document.getElementById("pdf-modal-frame");
