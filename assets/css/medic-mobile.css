@@ -3,3 +3,88 @@
   body { --medic-overlay: .82; }
   body.activity-page { --medic-overlay: .90; }
 }
+
+/* Ten sam nagłówek na stronie głównej i podstronach H-CORE EDU. */
+body > .wrap > header,
+body > .tw-wrap > header.tw-header {
+  gap: 12px;
+  padding: 16px;
+}
+body > .wrap > header .brand img,
+body > .wrap > header.top > a:first-child img,
+body > .tw-wrap > header.tw-header .tw-brand img {
+  display: block;
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+body > .wrap > header nav,
+body > .tw-wrap > header.tw-header nav.tw-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  min-width: 0;
+  overflow: visible;
+}
+body > .wrap > header nav a,
+body > .tw-wrap > header.tw-header nav.tw-nav a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: normal;
+  text-align: center;
+}
+
+@media (max-width: 860px) {
+  body > .wrap > header,
+  body > .tw-wrap > header.tw-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  body > .wrap > header .brand,
+  body > .wrap > header.top > a:first-child,
+  body > .tw-wrap > header.tw-header .tw-brand {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 520px) {
+  body > .wrap,
+  body.activity-page > .wrap,
+  body > .tw-wrap {
+    padding: 8px;
+  }
+  body > .wrap > header .brand img,
+  body > .wrap > header.top > a:first-child img,
+  body > .tw-wrap > header.tw-header .tw-brand img {
+    width: clamp(220px, 55vw, 300px);
+  }
+  body > .wrap > header nav,
+  body > .tw-wrap > header.tw-header nav.tw-nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    width: 100%;
+    padding: 0;
+    overflow: visible;
+  }
+  body > .wrap > header nav a,
+  body > .tw-wrap > header.tw-header nav.tw-nav a {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    min-width: 0;
+    text-align: left;
+    line-height: 1.3;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
