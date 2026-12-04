@@ -2,7 +2,7 @@
 
 :root { --bg:#0b0c0f; --text:#f3f5ff; --muted:#a9b0c0; --line:rgba(255,255,255,.10); --red:#d10b0b; --shadow:0 18px 60px rgba(0,0,0,.55); --radius:16px; }
 * { box-sizing:border-box; }
-body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,Helvetica,sans-serif; color:var(--text); background:linear-gradient(rgba(11,12,15,.72),rgba(11,12,15,.72)),url("/medic%20cbs.png") center/cover no-repeat fixed,radial-gradient(1200px 700px at 70% -10%,rgba(209,11,11,.25),transparent 60%),radial-gradient(900px 600px at 20% 0%,rgba(255,255,255,.06),transparent 55%),var(--bg); line-height:1.5; }
+body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,Helvetica,sans-serif; color:var(--text); background:linear-gradient(rgba(11,12,15,.72),rgba(11,12,15,.72)),url("/medic%20cbs.png?v=20261204-medic") center/cover no-repeat fixed,radial-gradient(1200px 700px at 70% -10%,rgba(209,11,11,.25),transparent 60%),radial-gradient(900px 600px at 20% 0%,rgba(255,255,255,.06),transparent 55%),var(--bg); line-height:1.5; }
 a { color:inherit; }
 a:focus-visible { outline:3px solid #fff; outline-offset:4px; }
 .wrap { max-width:1240px; margin:0 auto; padding:12px; }
