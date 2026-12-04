@@ -1,4 +1,5 @@
 /* Jedna siła przyciemnienia zdjęcia tła na telefonach we wszystkich sekcjach. */
 @media (max-width: 860px) {
-  body, body.activity-page { --medic-overlay: .82; }
+  body { --medic-overlay: .82; }
+  body.activity-page { --medic-overlay: .88; }
 }
