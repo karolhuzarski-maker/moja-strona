@@ -159,23 +159,41 @@
             background: linear-gradient(180deg, rgba(209, 11, 11, .25), rgba(255, 255, 255, .03));
         }
 
-        header nav a.tab-btn--sks {
+        header nav button.tab-btn--sks {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            font-size: 14px;
+            line-height: 1.5;
             border-color: #e13a3a;
             background: linear-gradient(180deg, #c70d16, #85070d);
             color: #fff;
             box-shadow: 0 6px 18px rgba(151, 5, 12, .32);
         }
 
-        header nav a.tab-btn--sks:hover,
-        header nav a.tab-btn--sks:focus-visible {
+        header nav button.tab-btn--sks:hover,
+        header nav button.tab-btn--sks:focus-visible {
             border-color: #ff7777;
             background: linear-gradient(180deg, #e51b26, #a90913);
             box-shadow: 0 8px 22px rgba(151, 5, 12, .48);
         }
 
-        header nav a.tab-btn--sks:focus-visible {
+        header nav button.tab-btn--sks:focus-visible {
             outline: 2px solid #fff;
             outline-offset: 3px;
+        }
+
+        @media (max-width: 520px) {
+            header nav button.tab-btn--sks {
+                display: flex;
+                justify-content: flex-start;
+                width: 100%;
+                min-width: 0;
+                line-height: 1.3;
+                white-space: normal;
+                overflow-wrap: anywhere;
+            }
         }
 
         /* Hero */
@@ -761,6 +779,14 @@
         .ncage-dialog-content .ncage-dialog-code {color:#fff;font-weight:800;letter-spacing:.05em}
         .ncage-dialog-link {display:inline-flex;padding:10px 14px;border:1px solid rgba(209,11,11,.7);border-radius:9px;background:rgba(209,11,11,.25);font-weight:700;text-decoration:none}
         .ncage-dialog-link:hover,.ncage-dialog-link:focus-visible {background:rgba(209,11,11,.42)}
+        .sks-dialog {width:min(540px,calc(100% - 28px));max-height:calc(100dvh - 28px);padding:26px;border:1px solid rgba(209,11,11,.65);border-radius:16px;background:#14161b;color:var(--text);box-shadow:0 25px 90px rgba(0,0,0,.7)}
+        .sks-dialog::backdrop {background:rgba(3,5,8,.82)}
+        .sks-dialog h2 {margin:12px 0 9px;font-family:"Rajdhani","Segoe UI",sans-serif;font-size:1.8rem;line-height:1.1}
+        .sks-dialog p {margin:0 0 18px;color:#c8d0e2}
+        .sks-dialog-logo {display:block;width:min(240px,75%);height:auto;padding:7px;border-radius:8px;background:#fff}
+        .sks-dialog-close {position:absolute;top:10px;right:10px;width:40px;height:40px;border:1px solid rgba(255,255,255,.25);border-radius:8px;background:#20232b;color:#fff;font-size:24px;cursor:pointer}
+        .sks-dialog-link {display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border-radius:8px;background:#bd0b0b;color:#fff;font-weight:800;text-decoration:none}
+        .sks-dialog-link:hover,.sks-dialog-link:focus-visible {background:#e01a1a}
         @media (max-width:1100px) {.hero-ncage {max-width:100%}}
         @media (max-width:520px) {
             .hero-ncage {gap:11px;padding:9px 11px 9px 8px}
@@ -792,7 +818,7 @@
             <nav aria-label="Nawigacja strony">
                 <a class="tab-btn" href="onas.html">Kadra H-CORE Edu</a>
                 <a class="tab-btn" href="szkolenia.html">Szkolenia</a>
-                <a class="tab-btn tab-btn--sks" href="https://stopkrwotokom-system.pl/" target="_blank" rel="noopener noreferrer">STOP KRWOTOKOM SYSTEM</a>
+                <button class="tab-btn tab-btn--sks" id="sks-nav-trigger" type="button" aria-haspopup="dialog" aria-controls="sks-dialog">STOP KRWOTOKOM SYSTEM</button>
                 <a class="tab-btn" href="forward-care-review.html">Forward Care Review</a>
                 <a class="tab-btn" href="dzialania.html">Działania</a>
                 <a class="tab-btn" href="kontakt.html">Kontakt</a>
@@ -932,6 +958,14 @@
         </footer>
     </div>
 
+    <dialog class="sks-dialog" id="sks-dialog" aria-labelledby="sks-dialog-title">
+        <form method="dialog"><button class="sks-dialog-close" type="submit" aria-label="Zamknij okno">×</button></form>
+        <img class="sks-dialog-logo" src="https://stopkrwotokom-system.pl/assets/images/logo-stop-krwotokom-system-20261130.webp" alt="" width="1200" height="600" />
+        <h2 id="sks-dialog-title">STOP KRWOTOKOM SYSTEM</h2>
+        <p>Polski system kontroli krwotoków H-CORE EDU. Poznaj program, szkolenia i ścieżkę instruktorską na osobnej stronie.</p>
+        <a class="sks-dialog-link" href="https://stopkrwotokom-system.pl/" target="_blank" rel="noopener noreferrer">Przejdź do strony SKS</a>
+    </dialog>
+
     <dialog class="ncage-dialog" id="ncage-dialog" aria-labelledby="ncage-dialog-title">
         <button class="ncage-dialog-close" type="button" aria-label="Zamknij informacje o kodzie NCAGE">×</button>
         <div class="ncage-dialog-content">
@@ -957,6 +991,9 @@
     </div>
 
     <script>
+        document.getElementById("sks-nav-trigger").addEventListener("click", () => {
+            document.getElementById("sks-dialog").showModal();
+        });
         const ncageTrigger = document.getElementById("ncage-trigger");
         const ncageDialog = document.getElementById("ncage-dialog");
         ncageTrigger?.addEventListener("click", () => ncageDialog?.showModal());
