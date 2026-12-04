@@ -703,6 +703,56 @@
         #panel-szkolenia .card-link > p {margin-bottom:16px;}
         #panel-szkolenia .training-cta {display:inline-flex;align-items:center;align-self:flex-start;margin-top:auto;padding:9px 13px;border-radius:8px;border:1px solid rgba(209,11,11,.65);background:linear-gradient(180deg,#d10b0b,#8f0505);color:#fff;font-weight:800;font-size:13px;letter-spacing:.03em}
 
+        .hero-ncage {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            width: 100%;
+            max-width: calc(100% - 288px);
+            margin-top: 16px;
+            padding: 10px 16px 10px 10px;
+            border: 1px solid rgba(255,255,255,.28);
+            border-left: 3px solid var(--red);
+            border-radius: 12px;
+            background: linear-gradient(110deg, rgba(20,24,31,.96), rgba(31,35,43,.86));
+            box-shadow: 0 12px 30px rgba(0,0,0,.26);
+            color: var(--text);
+            font: inherit;
+            text-align: left;
+            cursor: pointer;
+        }
+        .hero-ncage:hover, .hero-ncage:focus-visible {border-color: rgba(255,255,255,.55); background: rgba(37,42,50,.96)}
+        .hero-ncage:focus-visible {outline: 2px solid #fff;outline-offset: 3px}
+        .hero-ncage img {display:block;flex:none;width:86px;height:auto;background:#fff;border-radius:6px}
+        .hero-ncage-copy {display:flex;flex-direction:column;gap:3px;min-width:0}
+        .hero-ncage-copy strong {font-family:"Rajdhani","Barlow Condensed",sans-serif;font-size:clamp(1.13rem,2vw,1.43rem);line-height:1.1;letter-spacing:.025em}
+        .hero-ncage-copy small {color:#d8dce7;font-size:.88rem;line-height:1.35}
+        .hero-ncage-more {margin-left:auto;color:#f1b6b6;font-size:1.35rem;line-height:1}
+
+        .ncage-dialog {width:min(670px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:26px;border:1px solid rgba(255,255,255,.3);border-radius:16px;background:#151920;color:var(--text);box-shadow:0 25px 80px rgba(0,0,0,.7)}
+        .ncage-dialog::backdrop {background:rgba(4,6,9,.82);backdrop-filter:blur(4px)}
+        .ncage-dialog-close {position:absolute;top:10px;right:10px;width:40px;height:40px;border:1px solid rgba(255,255,255,.3);border-radius:50%;background:#272c35;color:#fff;font-size:1.5rem;line-height:1;cursor:pointer}
+        .ncage-dialog-close:focus-visible {outline:2px solid #fff;outline-offset:2px}
+        .ncage-dialog-content {display:grid;grid-template-columns: minmax(0,210px) minmax(0,1fr);align-items:center;gap:24px;padding-top:12px}
+        .ncage-dialog-content img {display:block;width:100%;height:auto;background:#fff;border-radius:8px}
+        .ncage-dialog-content h2 {margin:0 0 12px;font-family:"Rajdhani","Barlow Condensed",sans-serif;font-size:1.6rem;line-height:1.1}
+        .ncage-dialog-content p {margin:0 0 14px;color:#d8dce7}
+        .ncage-dialog-content .ncage-dialog-code {color:#fff;font-weight:800;letter-spacing:.05em}
+        .ncage-dialog-link {display:inline-flex;padding:10px 14px;border:1px solid rgba(209,11,11,.7);border-radius:9px;background:rgba(209,11,11,.25);font-weight:700;text-decoration:none}
+        .ncage-dialog-link:hover,.ncage-dialog-link:focus-visible {background:rgba(209,11,11,.42)}
+        @media (max-width:1100px) {.hero-ncage {max-width:100%}}
+        @media (max-width:520px) {
+            .hero-ncage {gap:11px;padding:9px 11px 9px 8px}
+            .hero-ncage img {width:68px}
+            .hero-ncage-copy strong {font-size:1.1rem}
+            .hero-ncage-copy small {font-size:.77rem}
+            .ncage-dialog {padding:18px}
+            .ncage-dialog-content {grid-template-columns:1fr;gap:14px;text-align:center;padding-top:24px}
+            .ncage-dialog-content img {width:min(40vw,155px);margin:auto}
+        }
+
         .home-kpp-promo {position:absolute;right:26px;top:50%;transform:translateY(-50%);display:block;width:250px;z-index:1;border-radius:10px;outline-offset:4px}
         .home-kpp-promo img {display:block;width:100%;height:auto;border:1px solid rgba(255,255,255,.25);border-radius:10px;box-shadow:0 12px 36px rgba(0,0,0,.55);transition:filter .2s ease,border-color .2s ease}
         .home-kpp-promo:hover img,.home-kpp-promo:focus-visible img {filter:brightness(1.12);border-color:rgba(255,255,255,.65)}
@@ -737,6 +787,15 @@
                 <a class="btn primary" href="https://www.facebook.com/profile.php?id=61587227281522" target="_blank"
                     rel="noopener">Facebook</a>
             </div>
+
+            <button class="hero-ncage" id="ncage-trigger" type="button" aria-haspopup="dialog" aria-controls="ncage-dialog" aria-label="H-CORE EDU, kod NATO NCAGE 9DDNH — pokaż symbol i szczegóły">
+                <img src="assets/images/ncage-nato-9ddnh.png" width="651" height="748" alt="" decoding="async" />
+                <span class="hero-ncage-copy">
+                    <strong>H-CORE EDU · NCAGE 9DDNH</strong>
+                    <small>Kod identyfikacyjny podmiotu w Systemie Kodyfikacyjnym NATO</small>
+                </span>
+                <span class="hero-ncage-more" aria-hidden="true">↗</span>
+            </button>
 
             <p class="hero-lead">
                 H-CORE Edu przygotowuje cywili, ZRM i służby do skutecznego działania w sytuacjach nagłych — od masywnych krwotoków po zdarzenia mnogie, stres operacyjny, blackout i ewakuację.
@@ -853,6 +912,19 @@
         </footer>
     </div>
 
+    <dialog class="ncage-dialog" id="ncage-dialog" aria-labelledby="ncage-dialog-title">
+        <button class="ncage-dialog-close" type="button" aria-label="Zamknij informacje o kodzie NCAGE">×</button>
+        <div class="ncage-dialog-content">
+            <img src="assets/images/ncage-nato-9ddnh.png" width="651" height="748" alt="Symbol kodu NCAGE 9DDNH" />
+            <div>
+                <p class="ncage-dialog-code">H-CORE EDU · NCAGE 9DDNH</p>
+                <h2 id="ncage-dialog-title">Identyfikacja w Systemie Kodyfikacyjnym NATO</h2>
+                <p>Kod NCAGE 9DDNH identyfikuje H-CORE EDU jako podmiot gospodarczy. Nadało go Wojskowe Centrum Normalizacji, Jakości i Kodyfikacji.</p>
+                <a class="ncage-dialog-link" href="kontakt.html">Zapytaj o szkolenie dla zespołu ↗</a>
+            </div>
+        </div>
+    </dialog>
+
     <div class="image-modal" id="pdf-modal" aria-hidden="true" role="dialog" aria-modal="true"
         aria-label="Oferta szkolenia (PDF)">
         <button class="image-modal-close" id="pdf-modal-close" type="button" aria-label="Zamknij">×</button>
@@ -865,6 +937,11 @@
     </div>
 
     <script>
+        const ncageTrigger = document.getElementById("ncage-trigger");
+        const ncageDialog = document.getElementById("ncage-dialog");
+        ncageTrigger?.addEventListener("click", () => ncageDialog?.showModal());
+        ncageDialog?.querySelector(".ncage-dialog-close")?.addEventListener("click", () => ncageDialog.close());
+
         const coreCta = document.getElementById("btn-program-core");
         coreCta?.addEventListener("click", (e) => {
             e.preventDefault();
