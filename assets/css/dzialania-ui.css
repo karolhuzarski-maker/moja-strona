@@ -8,7 +8,7 @@ body.activity-page {
   --activity-text: #f3f5ff;
   --activity-muted: #c8d0e2;
   --activity-line: rgba(216, 227, 240, .16);
-  --medic-overlay: .80;
+  --medic-overlay: .88;
   margin: 0;
   min-height: 100vh;
   overflow-x: hidden;
