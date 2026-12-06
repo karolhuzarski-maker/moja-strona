@@ -749,8 +749,8 @@
             gap: 16px;
             width: 100%;
             max-width: calc(100% - 288px);
-            margin-top: 16px;
-            padding: 10px 16px 10px 10px;
+            margin-top: 0;
+            padding: 7px 12px 7px 8px;
             border: 1px solid rgba(255,255,255,.28);
             border-left: 3px solid var(--red);
             border-radius: 12px;
@@ -763,7 +763,7 @@
         }
         .hero-ncage:hover, .hero-ncage:focus-visible {border-color: rgba(255,255,255,.55); background: rgba(37,42,50,.96)}
         .hero-ncage:focus-visible {outline: 2px solid #fff;outline-offset: 3px}
-        .hero-ncage img {display:block;flex:none;width:86px;height:auto;background:#fff;border-radius:6px}
+        .hero-ncage img {display:block;flex:none;width:72px;height:auto;background:#fff;border-radius:6px}
         .hero-ncage-copy {display:flex;flex-direction:column;gap:3px;min-width:0}
         .hero-ncage-copy strong {font-family:"Rajdhani","Barlow Condensed",sans-serif;font-size:clamp(1.13rem,2vw,1.43rem);line-height:1.1;letter-spacing:.025em}
         .hero-ncage-copy small {color:#d8dce7;font-size:.88rem;line-height:1.35}
@@ -791,7 +791,7 @@
         @media (max-width:1100px) {.hero-ncage {max-width:100%}}
         @media (max-width:520px) {
             .hero-ncage {gap:11px;padding:9px 11px 9px 8px}
-            .hero-ncage img {width:68px}
+            .hero-ncage img {width:62px}
             .hero-ncage-copy strong {font-size:1.1rem}
             .hero-ncage-copy small {font-size:.77rem}
             .hero-ncage-more {font-size:.72rem}
@@ -800,9 +800,20 @@
             .ncage-dialog-content img {width:min(40vw,155px);margin:auto}
         }
 
-        .home-kpp-promo {position:absolute;right:26px;top:50%;transform:translateY(-50%);display:block;width:250px;z-index:1;border-radius:10px;outline-offset:4px}
-        .home-kpp-promo img {display:block;width:100%;height:auto;border:1px solid rgba(255,255,255,.25);border-radius:10px;box-shadow:0 12px 36px rgba(0,0,0,.55);transition:filter .2s ease,border-color .2s ease}
-        .home-kpp-promo:hover img,.home-kpp-promo:focus-visible img {filter:brightness(1.12);border-color:rgba(255,255,255,.65)}
+        .hero .hero-offer {position:relative;z-index:1;margin:0 0 12px;max-width:70ch;color:#f3f5ff;font-size:1.08rem;font-weight:600;line-height:1.35}
+        .hero .cta-row {position:relative;z-index:1;margin:0 0 12px}
+        .hero-social {position:relative;z-index:1;margin-top:12px;font-size:.88rem;color:#c8d0e2}
+        .hero-social a {text-underline-offset:3px}
+        .hero-social a:hover,.hero-social a:focus-visible {color:#fff}
+        .home-kpp-promo {position:absolute;right:26px;top:50%;transform:translateY(-50%);display:block;width:250px;z-index:1;border:1px solid rgba(255,255,255,.25);border-radius:10px;background:rgba(16,19,25,.92);color:#fff;text-decoration:none;box-shadow:0 12px 36px rgba(0,0,0,.55);outline-offset:4px;overflow:hidden}
+        .home-kpp-promo img {display:block;width:100%;height:auto;transition:filter .2s ease}
+        .home-kpp-promo:hover,.home-kpp-promo:focus-visible {border-color:rgba(255,255,255,.65)}
+        .home-kpp-promo:hover img,.home-kpp-promo:focus-visible img {filter:brightness(1.12)}
+        .home-kpp-promo-copy {display:block;padding:9px 11px 11px;line-height:1.25}
+        .home-kpp-promo-copy strong,.home-kpp-promo-copy span {display:block}
+        .home-kpp-promo-copy strong {font-size:1rem}
+        .home-kpp-promo-meta {margin-top:5px;color:#d9dce6;font-size:.82rem}
+        .home-kpp-promo-action {margin-top:7px;color:#ffb6b6;font-size:.85rem;font-weight:800;text-decoration:underline;text-underline-offset:3px}
         @media (max-width:1100px) {.home-kpp-promo {position:relative;right:auto;top:auto;transform:none;width:min(74vw,260px);margin:20px auto 2px}}
     </style>
   <link rel="stylesheet" href="/assets/css/medic-mobile.css?v=20261205-header" />
@@ -829,10 +840,9 @@
         <section class="hero">
 
             <h2>Gdy świat traci rytm, nie pozwól chaosowi przejąć kontroli.</h2>
+            <p class="hero-offer">Praktyczne szkolenia z kontroli krwotoków, ratownictwa taktycznego i reagowania kryzysowego — dla osób i zespołów.</p>
             <div class="cta-row">
-                <!-- PODMIEŃ link do FB -->
-                <a class="btn primary" href="https://www.facebook.com/profile.php?id=61587227281522" target="_blank"
-                    rel="noopener">Facebook</a>
+                <a class="btn primary" href="szkolenia.html">Zobacz szkolenia</a>
             </div>
 
             <button class="hero-ncage" id="ncage-trigger" type="button" aria-haspopup="dialog" aria-controls="ncage-dialog" aria-label="Zamówienia wojskowe, kod NATO NCAGE 9DDNH — pokaż symbol i szczegóły">
@@ -853,8 +863,14 @@
             <div class="pill">
                 <span>Krwotoki</span> • <span>Urazy</span> • <span>Zdarzenia mnogie</span> • <span>Blackout</span> • <span>Ewakuacja</span>
             </div>
-            <a class="home-kpp-promo" href="ratownik-kpp-w-strefie-walki.html" aria-label="Poznaj kurs Ratownik KPP w Strefie Walki, 21 stycznia 2027 w Krakowie">
-                <img src="assets/ratownik-kpp/kpp-krakow-21-01-2027.webp" width="1122" height="1402" alt="Ratownik KPP w Strefie Walki — Kraków, 21.01.2027, 500 zł" decoding="async">
+            <div class="hero-social"><a href="https://www.facebook.com/profile.php?id=61587227281522" target="_blank" rel="noopener">Facebook H-CORE EDU</a></div>
+            <a class="home-kpp-promo" href="ratownik-kpp-w-strefie-walki.html" aria-label="Ratownik KPP w Strefie Walki, 21 stycznia 2027, Kraków, 500 zł. Zobacz kurs">
+                <img src="assets/ratownik-kpp/kpp-krakow-21-01-2027.webp" width="1122" height="1402" alt="" decoding="async">
+                <span class="home-kpp-promo-copy">
+                    <strong>Ratownik KPP w Strefie Walki</strong>
+                    <span class="home-kpp-promo-meta">21.01.2027 • Kraków • 500 zł</span>
+                    <span class="home-kpp-promo-action">Zobacz kurs</span>
+                </span>
             </a>
         </section>
 
