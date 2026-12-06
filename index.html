@@ -240,6 +240,27 @@
             background: rgba(6, 10, 20, .35);
         }
 
+        .hero-title-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            max-width: 100%;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-title-row h2 { margin: 0; }
+        .hero-title-row img {
+            display: block;
+            width: 76px;
+            height: 76px;
+            flex: none;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, .45);
+        }
+
 
         .hero p {
             margin: 0;
@@ -721,6 +742,9 @@
                 padding: 6px 8px;
             }
 
+            .hero-title-row { gap: 8px; }
+            .hero-title-row img { width: 62px; height: 62px; }
+
             .image-modal {
                 padding: 10px;
             }
@@ -839,7 +863,10 @@
 
         <section class="hero">
 
-            <h2>Trenuj. Reaguj. Ratuj.</h2>
+            <div class="hero-title-row">
+                <h2>Trenuj. Reaguj. Ratuj.</h2>
+                <img src="assets/images/hcore-trr-patch.webp" width="320" height="320" alt="Naszywka H-CORE EDU TRR" decoding="async" />
+            </div>
             <p class="hero-offer">Praktyczne szkolenia z kontroli krwotoków, ratownictwa taktycznego i reagowania kryzysowego — dla osób i zespołów.</p>
             <div class="cta-row">
                 <a class="btn primary" href="szkolenia.html">Zobacz szkolenia</a>
