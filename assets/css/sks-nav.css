@@ -1,0 +1,98 @@
+/* Przycisk programu w menu podstron H-CORE EDU. */
+header nav a[href="https://stopkrwotokom-system.pl/"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #e13a3a;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #c70d16, #85070d);
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(151, 5, 12, .32);
+}
+
+header nav a[href="https://stopkrwotokom-system.pl/"]:hover,
+header nav a[href="https://stopkrwotokom-system.pl/"]:focus-visible {
+  border-color: #ff7777;
+  background: linear-gradient(180deg, #e51b26, #a90913);
+  box-shadow: 0 8px 22px rgba(151, 5, 12, .48);
+}
+
+header nav a[href="https://stopkrwotokom-system.pl/"]:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 520px) {
+  header nav a[href="https://stopkrwotokom-system.pl/"] {
+    justify-content: flex-start;
+    width: 100%;
+    min-width: 0;
+    line-height: 1.3;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
+
+.sks-nav-dialog {
+  width: min(540px, calc(100% - 28px));
+  max-height: calc(100dvh - 28px);
+  box-sizing: border-box;
+  padding: 26px;
+  border: 1px solid rgba(209, 11, 11, .65);
+  border-radius: 16px;
+  background: #14161b;
+  color: #f3f5ff;
+  box-shadow: 0 25px 90px rgba(0, 0, 0, .7);
+}
+
+.sks-nav-dialog::backdrop { background: rgba(3, 5, 8, .82); }
+.sks-nav-dialog h2 {
+  margin: 12px 0 9px;
+  font-family: "Rajdhani", "Segoe UI", sans-serif;
+  font-size: 1.8rem;
+  line-height: 1.1;
+}
+.sks-nav-dialog p { margin: 0 0 18px; color: #c8d0e2; }
+.sks-nav-dialog__logo {
+  display: block;
+  width: min(240px, 75%);
+  height: auto;
+  padding: 7px;
+  border-radius: 8px;
+  background: #fff;
+}
+.sks-nav-dialog__close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(255, 255, 255, .25);
+  border-radius: 8px;
+  background: #20232b;
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+}
+.sks-nav-dialog__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #bd0b0b;
+  color: #fff;
+  font-weight: 800;
+  text-decoration: none;
+}
+.sks-nav-dialog__link:hover,
+.sks-nav-dialog__link:focus-visible { background: #e01a1a; }
