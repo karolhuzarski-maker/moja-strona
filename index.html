@@ -329,6 +329,28 @@
             margin-top: 14px;
         }
 
+        @media (max-width: 860px) {
+            .pill {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 6px;
+                background: none;
+                border: 0;
+                padding: 0;
+            }
+            .pill .topic-divider { display: none; }
+            .pill span {
+                font-size: 13px;
+                line-height: 1.4;
+                padding: 5px 10px;
+                border: 1px solid var(--line);
+                border-radius: 16px;
+                background: rgba(0, 0, 0, .20);
+                max-width: 100%;
+                overflow-wrap: anywhere;
+            }
+        }
+
         /* Content area */
         .content {
             margin-top: 18px;
@@ -888,7 +910,7 @@
             <p class="seo-copy">Uczymy konkretnych procedur, pracy pod presją i decyzji w pierwszych minutach zdarzenia. Szkolimy praktycznie, scenariuszowo i zadaniowo - w Krakowie oraz na terenie całej Polski.</p>
 
             <div class="pill">
-                <span>Krwotoki</span> • <span>Urazy</span> • <span>Zdarzenia mnogie</span> • <span>Awarie zasilania</span> • <span>Ewakuacja</span>
+                <span>Krwotoki</span> <span class="topic-divider" aria-hidden="true">•</span> <span>Urazy</span> <span class="topic-divider" aria-hidden="true">•</span> <span>Zdarzenia mnogie</span> <span class="topic-divider" aria-hidden="true">•</span> <span>Awarie zasilania</span> <span class="topic-divider" aria-hidden="true">•</span> <span>Ewakuacja</span>
             </div>
             <div class="hero-social"><a href="https://www.facebook.com/profile.php?id=61587227281522" target="_blank" rel="noopener">Facebook H-CORE EDU</a></div>
             <a class="home-kpp-promo" href="ratownik-kpp-w-strefie-walki.html" aria-label="Ratownik KPP w Strefie Walki, 21 stycznia 2027, Kraków, 500 zł. Zobacz kurs">
