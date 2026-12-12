@@ -1,13 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.h-core.edu.pl/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.h-core.edu.pl/news.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
+  <url><loc>https://www.h-core.edu.pl/</loc></url>
+  <url><loc>https://www.h-core.edu.pl/dzialania.html</loc></url>
+  <url><loc>https://www.h-core.edu.pl/dzialania/konferencja-zarzadzanie-kryzysowe-ochrona-ludnosci-ratownictwo/</loc></url>
+  <url><loc>https://www.h-core.edu.pl/forward-care-review.html</loc></url>
+  <url><loc>https://www.h-core.edu.pl/forward-care-review/evidence-to-nie-uprawnienie/</loc></url>
+  <url><loc>https://www.h-core.edu.pl/h-core-k9.html</loc></url>
+  <url><loc>https://www.h-core.edu.pl/konferencja-k1k2-bron-palna.html</loc></url>
+  <url><loc>https://www.h-core.edu.pl/kontakt.html</loc></url>
+  <url><loc>https://www.h-core.edu.pl/leczenie-ran-wojennych.html</loc></url>
+  <url><loc>https://www.h-core.edu.pl/onas.html</loc></url>
+  <url><loc>https://www.h-core.edu.pl/ratownik-kpp-w-strefie-walki.html</loc></url>
+  <url><loc>https://www.h-core.edu.pl/szkolenia.html</loc></url>
+  <url><loc>https://www.h-core.edu.pl/szkolenie-shell.html</loc></url>
+  <url><loc>https://www.h-core.edu.pl/tactical-military-trauma-care.html</loc></url>
+  <url><loc>https://www.h-core.edu.pl/tactical-officer-trauma-care.html</loc></url>
+  <url><loc>https://www.h-core.edu.pl/trauma-workshop.html</loc></url>
 </urlset>
