@@ -1,0 +1,61 @@
+/* Ratownik KPP – wspólne przyciski na kartach i w opisie kursu. */
+.kpp-enrol, .kpp-program {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 15px;
+  border-radius: 7px;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.3;
+  font-weight: 750;
+  text-decoration: none;
+  text-align: center;
+}
+.kpp-enrol {
+  background: linear-gradient(180deg, #ce1624, #a20d19);
+  box-shadow: inset 0 0 0 1px #ff93934d;
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+}
+.kpp-enrol:hover { background: #d11b2a; }
+.kpp-enrol:focus-visible, .kpp-program:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+.kpp-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: auto;
+}
+#ratownik-kpp-card { position: relative; }
+#ratownik-kpp-card .kpp-actions a { flex: 1 1 150px; padding-inline: 8px; }
+.kpp-program { border: 1px solid #ffffff59; }
+.kpp-program:hover { background: #ffffff12; }
+/* Karta i zdjęcie nadal otwierają opis, tylko czerwony przycisk kieruje do Stripe. */
+.kpp-program::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+.home-kpp-promo .kpp-actions { margin-top: 9px; gap: 6px; }
+.home-kpp-promo .kpp-program { padding-inline: 3px; border: 0; text-decoration: underline; text-underline-offset: 3px; }
+.home-kpp-promo .kpp-enrol { flex: 1 0 auto; padding-inline: 8px; }
+.home-kpp-promo .kpp-actions a { font-size: 13px; }
+.kpp-date { margin: 0 0 10px; font-size: 14px; color: #c4cdd9; }
+.kpp-date strong { color: #fff; }
+.kpp-note { color: #b7c1cc; margin: 8px 0 0; font-size: 12px; }
+.hero-actions .kpp-enrol, .bottom-in .kpp-enrol { min-height: 48px; padding-inline: 22px; font-size: 15px; }
+.hero-actions .btn-outline { padding: 12px 15px; font-size: 13px; text-align: center; }
+.hero-actions .btn-outline:hover { background: #ffffff12; }
+@media (max-width: 440px) {
+  .hero .hero-actions { gap: 8px; }
+  .hero-actions a, .bottom-in .kpp-enrol { width: 100%; }
+  .kpp-date { font-size: 13px; }
+}

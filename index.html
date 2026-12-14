@@ -853,16 +853,16 @@
         .hero-social a:hover,.hero-social a:focus-visible {color:#fff}
         .home-kpp-promo {position:absolute;right:26px;top:50%;transform:translateY(-50%);display:block;width:250px;z-index:1;border:1px solid rgba(255,255,255,.25);border-radius:10px;background:rgba(16,19,25,.92);color:#fff;text-decoration:none;box-shadow:0 12px 36px rgba(0,0,0,.55);outline-offset:4px;overflow:hidden}
         .home-kpp-promo img {display:block;width:100%;height:auto;transition:filter .2s ease}
-        .home-kpp-promo:hover,.home-kpp-promo:focus-visible {border-color:rgba(255,255,255,.65)}
-        .home-kpp-promo:hover img,.home-kpp-promo:focus-visible img {filter:brightness(1.12)}
+        .home-kpp-promo:hover,.home-kpp-promo:focus-within {border-color:rgba(255,255,255,.65)}
+        .home-kpp-promo:hover img,.home-kpp-promo:focus-within img {filter:brightness(1.12)}
         .home-kpp-promo-copy {display:block;padding:9px 11px 11px;border-bottom:1px solid rgba(209,11,11,.45);line-height:1.25}
         .home-kpp-promo-copy strong,.home-kpp-promo-copy span {display:block}
         .home-kpp-promo-copy strong {font-size:1rem}
         .home-kpp-promo-meta {margin-top:5px;color:#d9dce6;font-size:.82rem}
-        .home-kpp-promo-action {margin-top:7px;color:#ffb6b6;font-size:.85rem;font-weight:800;text-decoration:underline;text-underline-offset:3px}
         @media (max-width:1100px) {.home-kpp-promo {position:relative;right:auto;top:auto;transform:none;width:min(74vw,260px);margin:20px auto 2px}}
     </style>
   <link rel="stylesheet" href="/assets/css/medic-mobile.css?v=20261205-header" />
+  <link rel="stylesheet" href="/assets/css/kpp-enrolment.css?v=20261214" />
 </head>
 
 <body>
@@ -913,14 +913,17 @@
                 <span>Krwotoki</span> <span class="topic-divider" aria-hidden="true">•</span> <span>Urazy</span> <span class="topic-divider" aria-hidden="true">•</span> <span>Zdarzenia mnogie</span> <span class="topic-divider" aria-hidden="true">•</span> <span>Awarie zasilania</span> <span class="topic-divider" aria-hidden="true">•</span> <span>Ewakuacja</span>
             </div>
             <div class="hero-social"><a href="https://www.facebook.com/profile.php?id=61587227281522" target="_blank" rel="noopener">Facebook H-CORE EDU</a></div>
-            <a class="home-kpp-promo" href="ratownik-kpp-w-strefie-walki.html" aria-label="Ratownik KPP w Strefie Walki, 21 stycznia 2027, Kraków, 500 zł. Zobacz kurs">
-                <span class="home-kpp-promo-copy">
+            <article class="home-kpp-promo">
+                <div class="home-kpp-promo-copy">
                     <strong>Ratownik KPP w Strefie Walki</strong>
                     <span class="home-kpp-promo-meta">21.01.2027 • Kraków • 500 zł</span>
-                    <span class="home-kpp-promo-action">Zobacz kurs</span>
-                </span>
+                    <div class="kpp-actions">
+                      <a class="kpp-program" href="ratownik-kpp-w-strefie-walki.html" aria-label="Program kursu Ratownik KPP w Strefie Walki">Program</a>
+                      <a class="kpp-enrol" href="https://buy.stripe.com/00w6oJe6Ofbrg584jh6Zy04" aria-label="Zapisz się i zapłać 500 zł przez Stripe za kurs Ratownik KPP w Strefie Walki, Kraków, 21 stycznia 2027">Zapisz się i zapłać</a>
+                    </div>
+                </div>
                 <img src="assets/ratownik-kpp/kpp-krakow-21-01-2027.webp" width="1122" height="1402" alt="" decoding="async">
-            </a>
+            </article>
         </section>
 
         <main class="content" id="content">
@@ -975,11 +978,14 @@
                         <span class="training-cta">ZOBACZ PROGRAM</span>
                     </a>
 
-                    <a class="card card-link" id="ratownik-kpp-card" href="ratownik-kpp-w-strefie-walki.html" aria-label="Przejdź do podstrony Ratownik KPP w Strefie Walki">
+                    <article class="card card-link" id="ratownik-kpp-card">
                         <h3>Ratownik KPP w Strefie Walki</h3>
                         <p>Jednodniowy kurs dla ratowników KPP. Działanie przy zmiennym poziomie zagrożenia, tamowanie krwotoków, pakowanie ran (wound packing), udrażnianie dróg oddechowych, urazy klatki piersiowej, ewakuacja i organizacja punktu zbiórki poszkodowanych.<br>21.01.2027 • Kraków • 500 zł/os.<br>Czas: 8 × 60 min + 2 przerwy po 15 min • Scenariusze Stress Lab • Certyfikat H-CORE EDU.</p>
-                        <span class="training-cta">ZOBACZ PROGRAM</span>
-                    </a>
+                        <div class="kpp-actions">
+                          <a class="kpp-program" href="ratownik-kpp-w-strefie-walki.html" aria-label="Zobacz program kursu Ratownik KPP w Strefie Walki">Zobacz program</a>
+                          <a class="kpp-enrol" href="https://buy.stripe.com/00w6oJe6Ofbrg584jh6Zy04" aria-label="Zapisz się i zapłać 500 zł przez Stripe za kurs Ratownik KPP w Strefie Walki, Kraków, 21 stycznia 2027">Zapisz się i zapłać</a>
+                        </div>
+                    </article>
                     <a class="card card-link" id="trauma-workshop-card" href="trauma-workshop.html" aria-label="Przejdź do podstrony Trauma Workshop">
                         <h3>Trauma Workshop</h3>
                         <p>Postępowanie z pacjentem urazowym przy zmiennym poziomie zagrożenia w pracy ZRM.<br>Warsztat dla ratowników medycznych. Program wykorzystuje wybrane elementy TECC, moduł STOP KRWOTOKOM SYSTEM i schemat MARCH-PAWS.<br>Czas: 8 godz. dydaktycznych • Punkty edukacyjne: 8 pkt • Forma: warsztaty + scenariusze symulacyjne.</p>
